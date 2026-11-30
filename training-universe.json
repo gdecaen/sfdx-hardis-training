@@ -803,7 +803,7 @@
         {
           "lab": 10,
           "slug": "3-10-promote-a-subset-with-promotion-branches",
-          "title": "Promote a subset with promotion branches (Beta)",
+          "title": "Promote a subset with promotion branches",
           "description": "Carry three approved User Stories out of five from uat to preprod with an sfdx-hardis promotion branch, solve the cherry-pick conflict it raises, and weigh what that shortcut costs.",
           "time": "55 min"
         },

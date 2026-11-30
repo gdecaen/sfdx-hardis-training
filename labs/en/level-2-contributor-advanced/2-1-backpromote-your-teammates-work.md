@@ -27,7 +27,7 @@ depends_on:
 
 **Level**: 2 Contributor advanced
 
-**Time**: ~35 min<!-- observed --> (observed: median 37 min, 17 learners, fastest 12 min)<!-- /observed -->
+**Time**: ~35 min<!-- observed --> (observed: median 39 min, 22 learners, fastest 12 min)<!-- /observed -->
 
 **You will**: bring a teammate's merged story into your own dev org, decide what to keep when the
 tool asks, and learn what a backpromote will never do for you.
@@ -191,7 +191,7 @@ Goal: the Backpromote panel open on `helios-dev`, computing its plan.
 #### Do
 
 1. In the **DevOps Pipeline** panel, under **Project Contribution Workflow**, click the
-   **Backpromote (Beta)** card **(1)**
+   **Backpromote** card **(1)**
 
    ![The Backpromote card of the DevOps Pipeline panel](../../_assets/annotated/vscode/pipeline-cards--backpromote.png)
 
@@ -236,7 +236,8 @@ refresh is needed. On a Monday after a week off it is worth reading before anyth
 
 #### You should now see
 
-- For Romain's story alone, **WHERE** reads **1 Pull Request in the window**
+- **WHERE** reading **0 Pull Requests in the window**: this first time, nothing is picked yet. It
+  turns to **1 Pull Request in the window** when you pick Romain's story in step 4
 
 ### 4. Choose what comes down
 

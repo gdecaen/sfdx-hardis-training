@@ -20,7 +20,7 @@ depends_on:
 
 **Level**: 1 Contributor basics
 
-**Time**: ~25 min<!-- observed --> (observed: median 27 min, 44 learners, fastest 7 min)<!-- /observed -->
+**Time**: ~25 min<!-- observed --> (observed: median 27 min, 50 learners, fastest 7 min)<!-- /observed -->
 
 **You will**: do the whole loop again with no step-by-step, which is the only way to find out
 whether you learned it.
@@ -128,6 +128,11 @@ reviews it by hand, so it usually takes a couple of minutes. If something does n
 comment names the exact lab and what it looked for, you fix it, and you edit the issue to run it
 again.
 
+The files are not enough on their own. The job also reads, on GitHub, the Pull Request each lab
+ended with, and checks that **Simulate Deployment (sfdx-hardis)** ran on it against your org. That
+is the trace of the work itself, and why each lab merges through a Pull Request with its checks
+green rather than by a push.
+
 Your fork has to be public for the audit to read it. If it is private, the command offers to
 make it public.
 
@@ -161,9 +166,8 @@ It is recommended for any contributor, and required before Level 3.
 ## On a real project
 
 Your own team has no pipeline like this one yet? Setting one up on an org with years of history in
-it is what [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity), the company behind sfdx-hardis and this course, does for its
+it is what [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-professional-services/), the company behind sfdx-hardis and this course, does for its
 customers: setup, training and support. It is one of its practices, next to Agentforce, Revenue
 Cloud, Field Service and [the others](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-1).
 
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-1)
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-1)
+<!-- cloudity-services: capstone-1 -->

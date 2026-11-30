@@ -41,7 +41,7 @@ depends_on:
 
 **Level**: 3 Release Manager
 
-**Time**: ~1 h 35<!-- observed --> (observed: median 1 h 39, 14 learners, fastest 26 min)<!-- /observed -->
+**Time**: ~1 h 05<!-- observed --> (observed: median 1 h 05, 16 learners, fastest 17 min)<!-- /observed -->
 
 **You will**: turn a two-stage pipeline into a four-stage one that reaches production, give the two
 new stages their org and a credential a real project can live with, and publish all of it the way
@@ -576,7 +576,7 @@ something that has not happened yet.
 
 Most weeks a release manager promotes a whole branch: everything that is in `uat` goes to `preprod`
 together, because that is the version the testers tested. Some weeks the business signs off one
-story and not the one next to it, and the release date does not move. sfdx-hardis has a Beta
+story and not the one next to it, and the release date does not move. sfdx-hardis has a
 feature for that week, promotion branches, and [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) is where you use it.
 
 #### Do
@@ -589,8 +589,8 @@ feature for that week, promotion branches, and [Lab 3.10](3-10-promote-a-subset-
    impact as they drift from DevOps best practices*: it is there for every setting on it, this one
    included
 3. Click **Edit**
-4. Turn **Enable promotion branches (Beta)** **(1)** on
-5. Add one row to **Allowed promotion steps (Beta)** **(2)**:
+4. Turn **Enable promotion branches** **(1)** on
+5. Add one row to **Allowed promotion steps** **(2)**:
    - **Source branch**: `uat`
    - **Target branch**: `preprod`
 6. Click **Save**
@@ -623,13 +623,13 @@ this course happens in Labs 3.5 and 3.6.
 Turn the feature on here and it arrives in `uat`, `preprod` and `main` on its own, with the rest of
 the pipeline configuration, in time for [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md). Turn it on in [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) instead and you would owe
 yourself three merges before you could use it, which is exactly the kind of detail that makes a
-Beta feature look broken when it is only late.
+feature look broken when it is only late.
 
 </details>
 
 #### You should now see
 
-- **Enable promotion branches (Beta)** on, and one row in **Allowed promotion steps (Beta)**: `uat`
+- **Enable promotion branches** on, and one row in **Allowed promotion steps**: `uat`
   to `preprod`
 
 ### 11. Publish the configuration through a Pull Request
@@ -809,14 +809,14 @@ Configuration** commands. See
 
 ![The Scratch Org Pool panel, with four scratch orgs ready out of five](../../_assets/annotated/vscode/scratch-org-pool.png)
 
-Org initialization (Beta). It lists what every new scratch org or sandbox receives, in order:
+Org initialization. It lists what every new scratch org or sandbox receives, in order:
 packages, project sources, permission sets, data, Apex scripts. The pool runs the same steps when it
 fills up. Gear menu of the DevOps Pipeline, **Configure Org Initialization**. See
 [Initialize scratch orgs and sandboxes](https://sfdx-hardis.cloudity.com/salesforce-devops-org-initialization/).
 
 ![The Org Initialization panel, with the steps a new Helios scratch org would get](../../_assets/annotated/vscode/org-initialization.png)
 
-Replacement rules (Beta). Some metadata must differ from one org to the next: an endpoint URL, a
+Replacement rules. Some metadata must differ from one org to the next: an endpoint URL, a
 password read from a CI secret, a permission production must not grant. A replacement rule changes
 the files just before each deployment, for the org it deploys to, and the repository keeps one
 version. Helios could use one: each org books its panel batches with its own warehouse system, and
@@ -950,7 +950,7 @@ Welcome page > **Training: Level 3** > **Check my work**, then pick **Lab 3.1**.
 - [GitHub Actions authentication](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-auth-github/)
 - [Retrieve an existing org](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-existing-org/)
 - [Set up a scratch org pool](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-scratch-org-pool/)
-- [Initialize scratch orgs and sandboxes (Beta)](https://sfdx-hardis.cloudity.com/salesforce-devops-org-initialization/)
-- [Replacement rules (Beta)](https://sfdx-hardis.cloudity.com/salesforce-devops-config-replacement-rules/)
+- [Initialize scratch orgs and sandboxes](https://sfdx-hardis.cloudity.com/salesforce-devops-org-initialization/)
+- [Replacement rules](https://sfdx-hardis.cloudity.com/salesforce-devops-config-replacement-rules/)
 
 [Next: Lab 3.2 - Review and merge a contributor Pull Request](3-2-review-a-contributor-pull-request.md){ .md-button .md-button--primary }

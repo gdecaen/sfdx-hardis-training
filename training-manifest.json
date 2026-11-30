@@ -1057,7 +1057,7 @@
       "id": "lab-3-10",
       "level": 3,
       "lab": 10,
-      "title": "Promote a subset with promotion branches (Beta)",
+      "title": "Promote a subset with promotion branches",
       "file": "labs/en/level-3-release-manager/3-10-promote-a-subset-with-promotion-branches.md",
       "url": "https://sfdx-hardis-training.cloudity.com/en/level-3-release-manager/3-10-promote-a-subset-with-promotion-branches/",
       "commands": [

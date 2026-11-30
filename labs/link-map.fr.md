@@ -47,7 +47,7 @@ so a renamed documentation page fails CI here rather than surprising a learner.
 | Lab 3.7 - La production est cassée : hotfix et retrofit | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-7-hotfix-and-retrofit/ |
 | Lab 3.8 - Monitorer votre org de production | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-8-monitor-your-production-org/ |
 | Lab 3.9 - Générer la documentation du projet Salesforce | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-9-generate-the-project-documentation/ |
-| Lab 3.10 - Promouvoir un sous-ensemble avec les promotion branches (Beta) | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-10-promote-a-subset-with-promotion-branches/ |
+| Lab 3.10 - Promouvoir un sous-ensemble avec les promotion branches | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-10-promote-a-subset-with-promotion-branches/ |
 | Lab 3.11 - Épreuve finale : mener un cycle de release hebdomadaire | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-11-capstone-run-a-weekly-release-cycle/ |
 
 ## sfdx-hardis documentation pages used by the labs

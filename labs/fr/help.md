@@ -3,7 +3,7 @@ title: "Aide"
 description: "Où poser votre question quand une étape du cours ne fonctionne pas, et ce que Cloudity propose à une équipe qui utilise sfdx-hardis sur un vrai projet Salesforce : mise en place, formation et support."
 id: help
 lang: fr
-source_rev: "b8c2c02fae21fd84d79b67e1341fbfdab9edb63a"
+source_rev: "92c55cc19b868318022ef75f2ef809f6df43b007"
 ---
 
 # Aide
@@ -148,8 +148,7 @@ Le DevOps est une pratique parmi d'autres. La même société mène des projets 
 et des [services managés](https://cloudity.com/fr/services/services-manages/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help) pour une équipe qui préfère confier l'exploitation
 de son org.
 
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../_assets/brand/cloudity-services-fr.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help)
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../_assets/brand/cloudity-services-fr-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help)
+<!-- cloudity-services: help -->
 
 ## Le support est ce qui finance la maintenance de sfdx-hardis
 
@@ -163,5 +162,5 @@ votre équipe fait ses livraisons avec sfdx-hardis, un abonnement est le moyen l
 garder le projet vivant et en mouvement, et il met vos demandes d'évolution devant les personnes
 qui décident de ce qui sort ensuite.
 
-[Ce que propose Cloudity pour le DevOps](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity){ .md-button .md-button--primary }
+[Ce que propose Cloudity pour le DevOps](https://sfdx-hardis.cloudity.com/salesforce-professional-services/){ .md-button .md-button--primary }
 [Tous les services de Cloudity](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help){ .md-button }
