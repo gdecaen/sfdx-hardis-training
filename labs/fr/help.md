@@ -3,7 +3,7 @@ title: "Aide"
 description: "Où poser votre question quand une étape du cours ne fonctionne pas, et ce que Cloudity propose à une équipe qui utilise sfdx-hardis sur un vrai projet Salesforce : mise en place, formation et support."
 id: help
 lang: fr
-source_rev: "7ddf86df78ef1e161167f267a9607b3a58e86ae1"
+source_rev: "92c55cc19b868318022ef75f2ef809f6df43b007"
 ---
 
 # Aide
@@ -107,6 +107,12 @@ stories du Niveau 2 en un seul commit qu'aucune Pull Request de votre fork n'a f
 ne lance que les deployment actions des Pull Requests qu'elle transporte : celle-ci leur donne une
 Pull Request.
 
+Le reset n'active ni ne désactive GitHub Actions. Si vous les avez désactivées dans votre fork entre
+deux tentatives, réactivez-les avant **Reset this level** : au Niveau 3, il attend les checks de
+cette Pull Request, et avec Actions désactivées ils ne démarrent jamais. L'onglet **Actions** de
+votre fork montre dans quel état il est, et **Trigger my workflows** dans le menu Training du
+Niveau 1 le vérifie pour vous.
+
 **Recommencer tout le cours.** Sur GitHub, ouvrez votre fork, puis **Settings**, descendez jusqu'à
 la **Danger Zone**, et cliquez sur **Delete this repository**. Supprimez aussi votre dossier local.
 Suivez ensuite à nouveau le
@@ -142,8 +148,7 @@ Le DevOps est une pratique parmi d'autres. La même société mène des projets 
 et des [services managés](https://cloudity.com/fr/services/services-manages/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help) pour une équipe qui préfère confier l'exploitation
 de son org.
 
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../_assets/brand/cloudity-services-fr.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help)
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../_assets/brand/cloudity-services-fr-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help)
+<!-- cloudity-services: help -->
 
 ## Le support est ce qui finance la maintenance de sfdx-hardis
 
@@ -157,5 +162,5 @@ votre équipe fait ses livraisons avec sfdx-hardis, un abonnement est le moyen l
 garder le projet vivant et en mouvement, et il met vos demandes d'évolution devant les personnes
 qui décident de ce qui sort ensuite.
 
-[Ce que propose Cloudity pour le DevOps](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity){ .md-button .md-button--primary }
+[Ce que propose Cloudity pour le DevOps](https://sfdx-hardis.cloudity.com/salesforce-professional-services/){ .md-button .md-button--primary }
 [Tous les services de Cloudity](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help){ .md-button }
