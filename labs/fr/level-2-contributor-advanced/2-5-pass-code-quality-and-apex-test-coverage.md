@@ -5,7 +5,7 @@ description: "Corrigez une trouvaille PMD et la couverture de code Apex qui bloq
 level: 2
 lab: 5
 lang: fr
-source_rev: "2f386b1b9dd5e5ad648ba643f272bc589ea1db70"
+source_rev: "ebd675efafaf2e9e072251d21168d999460aecd6"
 screenshots:
   - annotated/vscode/pipeline-cards--new-user-story
   - annotated/vscode/org-monitoring--apex-tests
@@ -21,7 +21,7 @@ depends_on:
 
 **Niveau** : 2 Contributeur avancé
 
-**Durée** : ~25 min<!-- observed --> (observé : médiane 26 min, 17 participants, le plus rapide 9 min)<!-- /observed -->
+**Durée** : ~25 min<!-- observed --> (observé : médiane 29 min, 23 participants, le plus rapide 9 min)<!-- /observed -->
 
 **Vous allez** : être bloqué deux fois par des robots, corriger les deux correctement plutôt que de
 les contourner, et apprendre à lancer les contrôles avant de pousser.
@@ -315,7 +315,7 @@ défaut. Le [Lab 3.8](../level-3-release-manager/3-8-monitor-your-production-org
 #### Pourquoi l'onglet Apex Tests est une autre chose
 
 Une Pull Request dans le panneau **DevOps Pipeline** peut afficher un onglet
-**Apex Tests (n) (beta)**. Il ne lance rien. Il choisit quelles classes de test le déploiement de
+**Apex Tests (n)**. Il ne lance rien. Il choisit quelles classes de test le déploiement de
 cette Pull Request va lancer, et il n'apparaît que sur les projets qui posent
 `enableDeploymentApexTestClasses`. Helios ne le fait pas : il lance `RunLocalTests`, tous les
 tests de l'org, à chaque fois.

@@ -133,8 +133,7 @@ DevOps is one practice among several. The same company delivers whole Salesforce
 [integration](https://cloudity.com/services/salesforce-implementation-integration/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help),
 and [Managed Services](https://cloudity.com/services/managed-services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help) for a team that would rather have its org run for it.
 
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../_assets/brand/cloudity-services-en.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help)
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../_assets/brand/cloudity-services-en-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help)
+<!-- cloudity-services: help -->
 
 ## Support is what keeps sfdx-hardis maintained
 
@@ -147,5 +146,5 @@ Support subscriptions are what pays for it, and for this course being free. If y
 deliveries on sfdx-hardis, a subscription is the most direct way to keep the project alive and
 moving, and it puts your feature requests in front of the people who decide what ships next.
 
-[What Cloudity offers for DevOps](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity){ .md-button .md-button--primary }
+[What Cloudity offers for DevOps](https://sfdx-hardis.cloudity.com/salesforce-professional-services/){ .md-button .md-button--primary }
 [All Cloudity services](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=help){ .md-button }

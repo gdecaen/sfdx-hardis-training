@@ -13,6 +13,7 @@
  * because the title, the description and the alternates depend on where the page
  * is published.
  */
+import { cloudityServicesBox } from "./cloudity-box.mjs";
 import { fill } from "./strings.mjs";
 import { duration } from "../stats/lab-times.mjs";
 import { PAGE_ROWS, WORLD_COUNT } from "../../site-theme/javascripts/guinea-run/core/hof.js";
@@ -397,7 +398,7 @@ function shareButtons({ s, holder, pageUrl, post }) {
  * every language, so a claim never has to write a page per locale and an old
  * badge gains the new languages by itself.
  */
-export function badgePage({ s, holder, badgeImage, bannerImage, postImage, cloudityBanner, courseUrl, pageUrl, recordUrl }) {
+export function badgePage({ s, holder, badgeImage, bannerImage, postImage, cloudityLogo, courseUrl, pageUrl, recordUrl }) {
   // The holder, not the raw record: a record written before names were stored
   // has only its key, and site.mjs is where that is filled in. Reading the
   // record here put "undefined" on the page while the index listed the person
@@ -472,14 +473,8 @@ export function badgePage({ s, holder, badgeImage, bannerImage, postImage, cloud
     "",
     s.badge.cloudity.link,
     "",
-    // The same banner as the home page, wide and stacked: a screen shows the one it can read
-    ...(cloudityBanner
-      ? [
-          `[![${s.badge.cloudity.bannerAlt}](${cloudityBanner.wide}){ .cloudity-banner .wide-only loading=lazy }](${s.badge.cloudity.bannerUrl})`,
-          `[![${s.badge.cloudity.bannerAlt}](${cloudityBanner.narrow}){ .cloudity-banner .narrow-only loading=lazy }](${s.badge.cloudity.bannerUrl})`,
-          ""
-        ]
-      : [])
+    // The same Cloudity services box as the home page, the Help page and the capstones
+    ...(cloudityLogo ? [cloudityServicesBox({ s, campaign: "badge", logo: cloudityLogo }), ""] : [])
   ].join("\n");
 }
 

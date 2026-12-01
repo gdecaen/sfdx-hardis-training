@@ -955,3 +955,126 @@ article:has(.lab-meta) th strong {
   color: var(--lab-check);
   font-weight: 700;
 }
+
+/* The Cloudity services box (scripts/lib/cloudity-box.mjs), at the foot of the home page, the Help
+   page, the capstones and the badge pages. The same block as the services block of the sfdx-hardis
+   documentation: a navy box, the white logo, two buttons, and the three steps of the offer. */
+.md-typeset .cl-services {
+  align-items: center;
+  background: linear-gradient(120deg, var(--cloudity-navy) 0%, var(--cloudity-navy) 45%, var(--cloudity-plum) 100%);
+  border-radius: 1rem;
+  box-shadow: 0 6px 22px rgb(27 10 63 / 28%);
+  color: #ffffff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin: 1.6rem 0;
+  padding: 1.8rem;
+}
+
+.md-typeset .cl-services > div {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.md-typeset .cl-services img.cl-services-logo {
+  border: 0;
+  box-shadow: none;
+  display: block;
+  height: 1.3rem;
+  width: auto;
+}
+
+.md-typeset .cl-services p {
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.8rem;
+  line-height: 1.6;
+  margin: 0 0 0.8rem;
+}
+
+.md-typeset .cl-services p.cl-services-title {
+  color: #ffffff;
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0.8rem 0 0.6rem;
+}
+
+.md-typeset .cl-services-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.md-typeset .cl-services a.cl-btn {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  display: inline-flex;
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-height: 2rem;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+}
+
+.md-typeset .cl-services a.cl-btn--light {
+  background: #ffffff;
+  color: var(--cloudity-blue);
+}
+
+.md-typeset .cl-services a.cl-btn--light:hover,
+.md-typeset .cl-services a.cl-btn--light:focus-visible {
+  background: #e8efff;
+  color: var(--cloudity-navy);
+}
+
+.md-typeset .cl-services a.cl-btn--ghost {
+  border-color: rgb(255 255 255 / 40%);
+  color: #ffffff;
+}
+
+.md-typeset .cl-services a.cl-btn--ghost:hover,
+.md-typeset .cl-services a.cl-btn--ghost:focus-visible {
+  background: rgb(255 255 255 / 12%);
+  color: #ffffff;
+}
+
+.md-typeset ol.cl-services-steps {
+  display: flex;
+  flex: 1.2 1 18rem;
+  flex-direction: column;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset ol.cl-services-steps > li {
+  background: rgb(255 255 255 / 6%);
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 0.7rem;
+  display: flex;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0.8rem 1rem;
+}
+
+.md-typeset ol.cl-services-steps > li > b {
+  color: #8a46f5;
+  font-size: 1.1rem;
+}
+
+.md-typeset ol.cl-services-steps .cl-step {
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.7rem;
+  line-height: 1.55;
+}
+
+.md-typeset ol.cl-services-steps .cl-step-title {
+  color: #ffffff;
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+}

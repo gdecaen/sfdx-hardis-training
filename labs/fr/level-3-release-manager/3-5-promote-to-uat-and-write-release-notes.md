@@ -5,7 +5,7 @@ description: "Protégez ce que l'UAT garde pour elle avec package-no-overwrite, 
 level: 3
 lab: 5
 lang: fr
-source_rev: "442e46f4924bd6d3cc4609ac6e8d5f0b6c7f72d3"
+source_rev: "42d629502906c684995cda51043891ed6e420e3c"
 screenshots:
   - annotated/vscode/devops-pipeline-level3--create-promotion
   - annotated/vscode/pipeline-branch-modal-level3--what-it-carries
@@ -26,7 +26,7 @@ depends_on:
 
 **Niveau** : 3 Release Manager
 
-**Durée** : ~50 min<!-- observed --> (observé : médiane 52 min, 15 participants, le plus rapide 19 min)<!-- /observed -->
+**Durée** : ~50 min<!-- observed --> (observé : médiane 52 min, 17 participants, le plus rapide 19 min)<!-- /observed -->
 
 **Vous allez** : protéger un réglage que l'UAT garde pour elle, faire votre première promotion entre
 deux branches majeures, lire les deployment actions qu'elle transporte, et produire le document que
@@ -219,7 +219,7 @@ never squash**.
 
 #### Pourquoi pas le bouton de promotion de la fenêtre de branche
 
-Une fenêtre de branche peut aussi afficher un bouton **Create promotion from <branche> (Beta)**
+Une fenêtre de branche peut aussi afficher un bouton **Create promotion from <branche>**
 et une case à cocher sur chaque ligne. Ce projet active cette fonctionnalité
 ([Lab 3.1](3-1-configure-the-pipeline-up-to-production.md)), mais `allowedPromotionSteps` n'autorise qu'une seule étape, `uat` vers
 `preprod` : la fenêtre d'`integration` n'a donc ni l'un ni l'autre. Vous les rencontrerez tous
@@ -374,7 +374,7 @@ description de la Pull Request de promotion.
 
 1. Ouvrez le panneau **DevOps Pipeline** et cliquez sur le nœud `uat`, comme vous aviez cliqué sur
    `integration` à l'étape 1
-2. Ignorez les cases à cocher et le bouton **Create promotion from uat (Beta)** de cette fenêtre
+2. Ignorez les cases à cocher et le bouton **Create promotion from uat** de cette fenêtre
    jusqu'au [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md)
 3. Dans le pied de page de cette fenêtre, le bouton de gauche affiche maintenant **Generate
    Promotion Notes for uat**. Cliquez dessus
@@ -484,7 +484,7 @@ déploiement delta s'applique entre branches majeures
 (`enableDeltaDeploymentBetweenMajorBranches`, désactivé par défaut, parce qu'une promotion est le
 pire moment pour découvrir que l'org cible a dérivé).
 
-Il existe une fonctionnalité en Beta pour les équipes qui doivent promouvoir un **sous-ensemble** de
+Il existe une fonctionnalité pour les équipes qui doivent promouvoir un **sous-ensemble** de
 ce qui attend, plutôt que tout : les [branches de
 promotion](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/). Le
 [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) s'en sert, délibérément tard, parce que cela prend son sens une fois que vous avez

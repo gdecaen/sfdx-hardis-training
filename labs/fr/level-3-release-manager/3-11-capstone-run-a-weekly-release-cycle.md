@@ -5,7 +5,7 @@ description: "Menez une semaine entière de release manager Salesforce sans pas-
 level: 3
 lab: 11
 lang: fr
-source_rev: "cd07b0a9c404e93723763c928efdbe3f9208e256"
+source_rev: "45bb8e57e497b16fb62fdc642dca801e5d1f0476"
 screenshots:
   - annotated/web/github-star-vscode-sfdx-hardis
   - annotated/vscode/welcome-custom-menu-3
@@ -21,7 +21,7 @@ depends_on:
 
 **Niveau** : 3 Release Manager
 
-**Durée** : ~1 h<!-- observed --> (observé : médiane 1 h, 15 participants, le plus rapide 20 min)<!-- /observed -->
+**Durée** : ~1 h<!-- observed --> (observé : médiane 1 h, 17 participants, le plus rapide 20 min)<!-- /observed -->
 
 **Vous allez** : faire une semaine entière d'une traite, sans pas-à-pas, et finir avec quelque chose
 que vous pourriez montrer à quelqu'un.
@@ -249,15 +249,14 @@ l'outillage.
 ## Quand vous préférez ne pas le faire seul
 
 Vous savez maintenant ce que coûte un cycle de release : quelqu'un au poste, chaque semaine. Quand
-personne dans votre équipe ne peut le tenir, [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity), la société derrière sfdx-hardis
+personne dans votre équipe ne peut le tenir, [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-professional-services/), la société derrière sfdx-hardis
 et ce cours, met la pipeline en place, forme l'équipe, et fournit un release manager en prestation.
 Ses [services managés](https://cloudity.com/fr/services/services-manages/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3) vont plus loin et exploitent l'org pour vous.
 
 La même société mène des projets Agentforce, Data Cloud, Revenue Cloud et Field Service :
 [voir tout ce que fait Cloudity](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3).
 
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../../_assets/brand/cloudity-services-fr.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3)
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../../_assets/brand/cloudity-services-fr-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3)
+<!-- cloudity-services: capstone-3 -->
 
 ## Merci
 
@@ -269,4 +268,4 @@ personne n'a signalés.
 
 - [Guide du release manager](https://sfdx-hardis.cloudity.com/salesforce-devops-release-home/)
 - [Checklist d'installation pour un vrai projet](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-checklist/)
-- [Branches de promotion (Beta)](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)
+- [Branches de promotion](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)

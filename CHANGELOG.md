@@ -3,6 +3,21 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-11-29
+
+- Lab 3.10 and the labs that name promotion branches, backpromote, org initialization, replacement rules or the Apex Tests tab no longer call them Beta, as sfdx-hardis no longer does.
+- The home page, the Help page, the capstones and the badge pages end on a Cloudity services box (setup, assistance, support) instead of the services banner, and link to the new Professional services page of the sfdx-hardis documentation.
+
+## 2026-11-28
+
+- Lab 2.6: step 1 says what to do when the check goes red on `no Layout named FlowRecord-Flow Layout`, a layout `helios-dev` can have when `helios-integration` does not.
+
+## 2026-11-24
+
+- Lab 2.1: step 3 says the **WHERE** block reads 0 Pull Requests on a first backpromote, and turns to 1 once Romain's story is picked in step 4.
+- Lab 2.2: step 3 opens the Pull Request with the **Create Pull Request** button of the Save / Publish panel, which targets `integration` in the learner's fork.
+- Badge claims: the audit also checks on GitHub that each lab ended with a merged Pull Request on which Simulate Deployment (sfdx-hardis) ran against the learner's org, and that no level went faster than its own deployment checks, so a fork filled with copied files no longer earns a badge.
+
 ## 2026-11-15
 
 - Lab 1.6: the window of a Pull Request in VS Code can search its comments, and the lab shows its search button next to the tabs, the job and the comment. Its pictures, and the ones of Lab 3.2, are taken again.

@@ -20,7 +20,7 @@ depends_on:
 
 **Level**: 2 Contributor advanced
 
-**Time**: ~45 min<!-- observed --> (observed: median 48 min, 17 learners, fastest 19 min)<!-- /observed -->
+**Time**: ~45 min<!-- observed --> (observed: median 48 min, 23 learners, fastest 19 min)<!-- /observed -->
 
 **You will**: deliver one story that contains a dependency to check, a data deployment action and a
 teammate working on the same permission set, with no step-by-step.
@@ -207,9 +207,8 @@ CI authentication, no monitoring. Level 3 is finishing it.
 ## On a real project
 
 Everything Level 2 put in your way happens on real projects too, usually on the day of a release.
-[Cloudity](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity), the company behind sfdx-hardis and this course, trains delivery teams and
+[Cloudity](https://sfdx-hardis.cloudity.com/salesforce-professional-services/), the company behind sfdx-hardis and this course, trains delivery teams and
 stays reachable after go-live. It also runs Salesforce projects of its own, from Agentforce and
 Revenue Cloud to Field Service: [see what it does](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-2).
 
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-2)
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-2)
+<!-- cloudity-services: capstone-2 -->

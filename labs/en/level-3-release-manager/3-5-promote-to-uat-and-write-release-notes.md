@@ -26,7 +26,7 @@ depends_on:
 
 **Level**: 3 Release Manager
 
-**Time**: ~50 min<!-- observed --> (observed: median 52 min, 15 learners, fastest 19 min)<!-- /observed -->
+**Time**: ~50 min<!-- observed --> (observed: median 52 min, 17 learners, fastest 19 min)<!-- /observed -->
 
 **You will**: protect a setting UAT keeps for itself, make your first promotion between two major
 branches, read the deployment actions it carries, and produce the document the business actually
@@ -205,7 +205,7 @@ same on its **How to merge** line: **use a merge commit, never squash**.
 
 #### Why not the promotion button of the branch window
 
-A branch window can also show a **Create promotion from <branch> (Beta)** button and a checkbox
+A branch window can also show a **Create promotion from <branch>** button and a checkbox
 on every row. This project turns that feature on ([Lab 3.1](3-1-configure-the-pipeline-up-to-production.md)), but `allowedPromotionSteps` allows
 one step only, `uat` to `preprod`, so the window of `integration` has neither. You will meet
 both on the window of `uat` in step 7.
@@ -356,7 +356,7 @@ description of the promotion Pull Request.
 
 1. Open the **DevOps Pipeline** panel and click the `uat` node, the same way you clicked
    `integration` in step 1
-2. Ignore the checkboxes and the **Create promotion from uat (Beta)** button of this window until
+2. Ignore the checkboxes and the **Create promotion from uat** button of this window until
    [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md)
 3. In the footer of that window, the left button now reads **Generate Promotion Notes for uat**.
    Click it
@@ -463,7 +463,7 @@ setup: `integration` into `uat` is a branch merged into another branch, and the 
 (`enableDeltaDeploymentBetweenMajorBranches`, off by default, because a promotion is the worst
 moment to discover the target org drifted).
 
-There is a Beta feature for teams who have to promote a **subset** of what is waiting, rather than
+There is a feature for teams who have to promote a **subset** of what is waiting, rather than
 everything: [promotion
 branches](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/). [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) uses
 it, deliberately late, because it makes sense once you have done a few releases the ordinary way.
