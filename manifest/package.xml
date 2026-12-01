@@ -1,22 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
+        <members>CrewCapacityBatch</members>
+        <members>CrewCapacityBatchTest</members>
+        <members>CrewSizeBackfillBatch</members>
+        <members>CrewSizeBackfillBatchTest</members>
         <members>InstallationScheduler</members>
         <members>InstallationSchedulerTest</members>
+        <members>MeterReadingAfterSaveFlow_Test</members>
+        <members>MeterReadingConstants</members>
+        <members>MeterReadingController</members>
+        <members>MeterReadingController_Test</members>
+        <members>MeterReadingSelector</members>
+        <members>MeterReadingSelector_Test</members>
+        <members>MeterReadingService</members>
+        <members>MeterReadingService_Test</members>
+        <members>MeterReadingTriggerHandler</members>
+        <members>MeterReadingTriggerHandler_Test</members>
+        <members>TestDataFactory</members>
+        <members>TriggerHandler</members>
+        <members>TriggerHandler_Test</members>
         <name>ApexClass</name>
+    </types>
+    <types>
+        <members>MeterReadingTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+    <types>
+        <members>Energy_Contract__c.Energy_Contract_Compact</members>
+        <members>Meter__c.Meter_Compact</members>
+        <members>Meter_Reading__c.Meter_Reading_Compact</members>
+        <name>CompactLayout</name>
     </types>
     <types>
         <members>Helios_Delivery</members>
         <name>CustomApplication</name>
     </types>
     <types>
+        <members>Crew_Capacity__c.Crew_Type__c</members>
+        <members>Crew_Capacity__c.External_Id__c</members>
+        <members>Crew_Capacity__c.Panels_Per_Day__c</members>
+        <members>Crew_Capacity__c.Roof_Type__c</members>
+        <members>Energy_Contract__c.Account__c</members>
+        <members>Energy_Contract__c.End_Date__c</members>
+        <members>Energy_Contract__c.Meter__c</members>
+        <members>Energy_Contract__c.Monthly_Consumption_kWh__c</members>
+        <members>Energy_Contract__c.Start_Date__c</members>
+        <members>Energy_Contract__c.Status__c</members>
+        <members>Handover_Item__c.External_Id__c</members>
+        <members>Handover_Item__c.Installation__c</members>
+        <members>Handover_Item__c.Is_Done__c</members>
+        <members>Handover_Item__c.Is_Template__c</members>
+        <members>Handover_Item__c.Label__c</members>
+        <members>Handover_Item__c.Sequence__c</members>
         <members>Installation__c.Account__c</members>
+        <members>Installation__c.Crew_Notes__c</members>
         <members>Installation__c.Crew_Size__c</members>
+        <members>Installation__c.Crew_Warning_Sent__c</members>
         <members>Installation__c.External_Id__c</members>
         <members>Installation__c.Install_Date__c</members>
+        <members>Installation__c.Panels_Required__c</members>
         <members>Installation__c.Roof_Type__c</members>
         <members>Installation__c.Status__c</members>
         <members>Installation__c.Total_Capacity_kW__c</members>
+        <members>Meter__c.Account__c</members>
+        <members>Meter__c.Last_Reading_Date__c</members>
+        <members>Meter__c.Last_Reading_Value__c</members>
+        <members>Meter__c.Meter_Type__c</members>
+        <members>Meter__c.Serial_Number__c</members>
+        <members>Meter_Reading__c.Abnormal__c</members>
+        <members>Meter_Reading__c.Meter__c</members>
+        <members>Meter_Reading__c.Reading_Date__c</members>
+        <members>Meter_Reading__c.Source__c</members>
+        <members>Meter_Reading__c.Value__c</members>
         <members>Panel_Batch__c.Arrival_Date__c</members>
         <members>Panel_Batch__c.Cost__c</members>
         <members>Panel_Batch__c.External_Id__c</members>
@@ -26,42 +82,89 @@
         <name>CustomField</name>
     </types>
     <types>
+        <members>Meter_Consumption_Trend_Down</members>
+        <members>Meter_Consumption_Trend_Error</members>
+        <members>Meter_Consumption_Trend_Loading</members>
+        <members>Meter_Consumption_Trend_Not_Enough</members>
+        <members>Meter_Consumption_Trend_Stable</members>
+        <members>Meter_Consumption_Trend_Title</members>
+        <members>Meter_Consumption_Trend_Up</members>
+        <members>Meter_Reading_Estimated_Task_Subject</members>
+        <members>Meter_Reading_History_Column_Date</members>
+        <members>Meter_Reading_History_Column_Source</members>
+        <members>Meter_Reading_History_Column_Value</members>
+        <members>Meter_Reading_History_Empty</members>
+        <members>Meter_Reading_History_Error</members>
+        <members>Meter_Reading_History_Loading</members>
+        <members>Meter_Reading_History_Title</members>
+        <name>CustomLabel</name>
+    </types>
+    <types>
+        <members>Crew_Capacity__c</members>
+        <members>Energy_Contract__c</members>
+        <members>Handover_Item__c</members>
         <members>Installation__c</members>
+        <members>Meter__c</members>
+        <members>Meter_Reading__c</members>
         <members>Panel_Batch__c</members>
         <name>CustomObject</name>
     </types>
     <types>
+        <members>Crew_Capacity__c</members>
+        <members>Energy_Contract__c</members>
+        <members>Handover_Item__c</members>
         <members>Installation__c</members>
+        <members>Meter__c</members>
+        <members>Meter_Reading__c</members>
         <members>Panel_Batch__c</members>
         <name>CustomTab</name>
     </types>
     <types>
         <members>Installation_Record_Page</members>
+        <members>Meter_Record_Page</members>
         <name>FlexiPage</name>
     </types>
     <types>
         <members>Installation_Assign_Crew</members>
         <members>Installation_Close_Check</members>
         <members>Installation_Crew_Warning</members>
+        <members>Meter_Reading_After_Save</members>
         <name>Flow</name>
     </types>
     <types>
+        <members>Helios_Crew_Leads</members>
+        <name>Group</name>
+    </types>
+    <types>
+        <members>Crew_Capacity__c-Crew Capacity Layout</members>
+        <members>Energy_Contract__c-Energy Contract Layout</members>
+        <members>Handover_Item__c-Handover Item Layout</members>
         <members>Installation__c-Installation Layout</members>
+        <members>Meter__c-Meter Layout</members>
+        <members>Meter_Reading__c-Meter Reading Layout</members>
         <members>Panel_Batch__c-Panel Batch Layout</members>
         <name>Layout</name>
     </types>
     <types>
         <members>installationTimeline</members>
+        <members>meterReadingHistory</members>
         <name>LightningComponentBundle</name>
     </types>
     <types>
+        <members>Crew_Capacity__c.All</members>
+        <members>Energy_Contract__c.All</members>
+        <members>Handover_Item__c.All</members>
         <members>Installation__c.All_Installations</members>
+        <members>Installation__c.Open_Installations</members>
+        <members>Meter__c.All</members>
+        <members>Meter_Reading__c.All</members>
         <members>Panel_Batch__c.All_Panel_Batches</members>
         <name>ListView</name>
     </types>
     <types>
         <members>Helios_Delivery_Crew</members>
         <members>Helios_Delivery_Manager</members>
+        <members>Helios_Energy_User</members>
         <name>PermissionSet</name>
     </types>
     <types>

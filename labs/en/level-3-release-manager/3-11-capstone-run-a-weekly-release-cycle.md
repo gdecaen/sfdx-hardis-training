@@ -21,7 +21,7 @@ depends_on:
 
 **Level**: 3 Release Manager
 
-**Time**: ~45 min
+**Time**: ~1 h<!-- observed --> (observed: median 1 h, 17 learners, fastest 20 min)<!-- /observed -->
 
 **You will**: do a whole week in one sitting, with no step-by-step, and end with something you could
 show somebody.
@@ -40,12 +40,12 @@ nobody is going to tell you the order to do things in.
 
 ### Monday: take in what contributors sent you
 
-Two Pull Requests wait. **US-020**, open since [Lab 3.4](3-4-merge-colliding-pull-requests.md) and still failing. And a new one from Romain:
+Two Pull Requests wait. US-020, open since [Lab 3.4](3-4-merge-colliding-pull-requests.md) and still failing. And a new one from Romain:
 **Training: Level 3** > **Simulate my teammates**, and pick **US-055 Install Date says which day it
 means**.
 
-Two more things are waiting, and not in a Pull Request: **US-058**, the warranty term, and
-**US-060**, the scaffolding flag, sitting in `uat` since [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) because the promotion branch
+Two more things are waiting, and not in a Pull Request: US-058, the warranty term, and
+US-060, the scaffolding flag, sitting in `uat` since [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) because the promotion branch
 went around them. The wording was approved over the weekend and the crews were briefed on Monday.
 Nothing to do about them today, and Thursday is where it matters.
 
@@ -68,7 +68,7 @@ it skipped, and check the org afterwards.
 
 ### Wednesday: promote to UAT
 
-Create the promotion from `integration` into `uat`. Read the deployment actions it carries **before**
+Create the promotion from `integration` into `uat`. Read the deployment actions it carries before
 merging, and do the manual steps afterwards.
 
 Verify in `helios-uat` that the stories are usable, not only deployed.
@@ -84,7 +84,7 @@ it again. Read the **Metadata** row with that in mind: what goes out this week i
 the retrofits travelling up from `integration`, and US-058 and US-060, which have been waiting in
 `uat` since [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md). A `deleted` count in that row is still the thing to stop on.
 
-**That promotion is also what ends the exception.** US-057, US-059 and US-061 went to `preprod` on
+That promotion is also what ends the exception. US-057, US-059 and US-061 went to `preprod` on
 their own last week; this one carries US-058 and US-060 the ordinary way, and `uat` and `preprod`
 hold the same thing again. It merges without a conflict because [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) step 9 retrofitted the
 promotion into `integration` the same day: the two files solved on the promotion branch meet their
@@ -99,7 +99,7 @@ this release is for, and put them in the description of the Pull Request from `p
 
 ### Friday: measure
 
-Open the **DORA metrics** panel from the gear menu of the **DevOps Pipeline**, as in [Lab 3.6](3-6-release-to-production-and-read-dora-metrics.md), and
+Open the **DORA metrics** panel with **Generate DORA Metrics** in the gear menu of the **DevOps Pipeline**, as in [Lab 3.6](3-6-release-to-production-and-read-dora-metrics.md), and
 read **Time to production** in the pipeline flow, the row of `main`, then the one of
 `integration`. Export the report again, **Export** then **Markdown report**, and compare it with the baseline you took in [Lab 3.6](3-6-release-to-production-and-read-dora-metrics.md).
 
@@ -118,8 +118,8 @@ ask:
 
 ## What makes this the capstone
 
-Nothing here is new. Every step is a lab you have done. What is new is that **nobody told you the
-order**, and the order is the job.
+Nothing here is new. Every step is a lab you have done. What is new is that nobody told you the
+order, and the order is the job.
 
 Three decisions you had to make without a lab telling you:
 
@@ -182,13 +182,15 @@ Eleven checks.
 
 Welcome page > **Training: Level 3** > **Claim my badge**.
 
-A Level 3 claim re-runs the **Level 1 and Level 2 audits first**. That is how the prerequisite is
+A Level 3 claim re-runs the Level 1 and Level 2 audits first. That is how the prerequisite is
 enforced, because a Trailmix cannot gate anything. The command runs those same audits on your
 machine before it opens anything, so you find out here rather than on the issue.
 
 Then, as for the two other levels: it asks for your Trailblazer username, the last part of the
 address of your Trailhead profile, and opens the claim form filled in. Pick your level in the
 **Level** dropdown, which a link cannot prefill, then tick the three boxes and submit.
+
+The badge is **sfdx-hardis Release Manager**.
 
 !!! tip "If the course helped you"
     [hardisgroupcom/vscode-sfdx-hardis](https://github.com/hardisgroupcom/vscode-sfdx-hardis) is the
@@ -197,8 +199,6 @@ address of your Trailhead profile, and opens the claim form filled in. Pick your
     course!
 
     ![The Star button of the vscode-sfdx-hardis repository on GitHub](../../_assets/annotated/web/github-star-vscode-sfdx-hardis.png)
-
-The badge is **sfdx-hardis Release Manager**.
 
 !!! tip "Put it on your LinkedIn banner"
     [Trailhead Banner](https://thb.nabondance.me/) draws a LinkedIn cover image from a Trailblazer
@@ -209,18 +209,23 @@ The badge is **sfdx-hardis Release Manager**.
 
 Three things worth doing in the week after you finish, in order of usefulness:
 
-**One: take the setup checklist to your own project.** The
+One: take the setup checklist to your own project. The
 [setup checklist](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-checklist/) is the list
 of everything a real pipeline needs. You have now done most of it once. Go through it against
 whatever project you actually work on and count what is missing.
 
-**Two: delete your training orgs, or keep them deliberately.** The scratch orgs delete themselves
+Two: delete your training orgs, or keep them deliberately. The scratch orgs delete themselves
 after 30 days. The two Developer Edition orgs holding a fictional solar company are fine to keep as a
 place to try things, and `helios-prod` stays a Dev Hub you can create scratch orgs from. If you keep
 them, delete the `SFDX_AUTH_URL_INTEGRATION` and `SFDX_AUTH_URL_UAT` secrets, which [Lab 3.1](3-1-configure-the-pipeline-up-to-production.md) left in
 place, and remember the JWT certificates in your fork (your own copy of the course repository on GitHub, for example `github.com/my-username/sfdx-hardis-training`) are real credentials to real orgs.
+The nightly crew capacity job of [Lab 2.4](../level-2-contributor-advanced/2-4-ship-reference-data-and-a-batch-with-deployment-actions.md) keeps running in every org it was scheduled in, and
+emails you a summary each night. **Training: Level 3** > **Clean up a training org** stops it, and
+removes the Helios app and its data from the org you pick. To keep Helios and lose only the email,
+open **Setup** > **Scheduled Jobs** in the org and click **Del** on the row of the job, `Helios crew capacity nightly` if you kept the
+name of the lab.
 
-**Three: keep promotion branches as the exception.** [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) had you assemble one, and this
+Three: keep promotion branches as the exception. [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) had you assemble one, and this
 week put the pipeline back. On a real project the pressure runs the other way: the first subset is
 agreed for a good reason, the second because the first one worked, and after a quarter nobody can
 say what any org contains. If you find yourself assembling one every week, the thing to fix is the
@@ -229,15 +234,14 @@ sign-off, not the tooling.
 ## When you would rather not do it alone
 
 You now know what a release cycle costs: somebody in the seat, every week. When nobody on your team
-can hold it, [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity), the company behind sfdx-hardis and this course, sets the
+can hold it, [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-professional-services/), the company behind sfdx-hardis and this course, sets the
 pipeline up, trains the team, and provides a release manager as a service. Its
 [Managed Services](https://cloudity.com/services/managed-services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3) go further and run the org for you.
 
 The same company delivers Agentforce, Data Cloud, Revenue Cloud and Field Service projects:
 [see everything Cloudity does](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3).
 
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3)
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3)
+<!-- cloudity-services: capstone-3 -->
 
 ## Thank you
 
@@ -248,4 +252,4 @@ training repository. The labs that are hardest to follow are usually the ones no
 
 - [Release Manager Guide](https://sfdx-hardis.cloudity.com/salesforce-devops-release-home/)
 - [Setup checklist for a real project](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-checklist/)
-- [Promotion branches (Beta)](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)
+- [Promotion branches](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)
