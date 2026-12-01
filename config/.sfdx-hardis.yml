@@ -275,3 +275,7 @@ serviceNowPostDeploymentComments: true
 useDeltaDeployment: false
 useDeltaDeploymentWithDependencies: false
 useSmartDeploymentTests: false
+releaseVersioningInitialVersion: 1.0.0
+releaseVersioningTagFormat: v{MAJ}.{MIN}.{PATCH}-rc.{RC}
+releaseVersioningTicketVersions: none
+monitoringRepository: https://github.com/gdecaen/sfdx-hardis-training-monitoring
