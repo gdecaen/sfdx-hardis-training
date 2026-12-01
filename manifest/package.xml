@@ -163,6 +163,7 @@
     <types>
         <members>Helios_Delivery_Crew</members>
         <members>Helios_Delivery_Manager</members>
+        <members>Helios_Energy_User</members>
         <name>PermissionSet</name>
     </types>
     <types>
