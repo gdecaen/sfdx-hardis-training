@@ -5,7 +5,10 @@ orgAuthenticationMode: secretsOnly
 availableTargetBranches:
   - integration
   - preprod
+  - preprod
 availableTargetBranchesLabels:
+  - The shared integration org, where every contributor merges
+  - Hotfixes on the production version, agreed with the release manager
   - The shared integration org, where every contributor merges
   - Hotfixes on the production version, agreed with the release manager
 branchPrefixChoices:
