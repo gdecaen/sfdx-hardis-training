@@ -5,7 +5,7 @@
     "Read by the lab driver of the extension (vscode-sfdx-hardis, yarn test:ui:labs), which opens",
     "a real Extension Development Host on a learner's clone and drives the real panels against the",
     "real Salesforce CLI and the real orgs. The same rule shape is understood by the headless",
-    "harness of the training-e2e skill, so a lab's answers are written once and can be replayed at",
+    "harness of the training scenario of the e2e skill, so a lab's answers are written once and can be replayed at",
     "either fidelity.",
     "",
     "A rule fires once, in the order it appears here:",
@@ -42,6 +42,11 @@
           "$comment": "The lab says 15 to 20 minutes. A cold run that creates three scratch orgs, deploys the app into each and imports the data takes longer than that: 40 minutes was not enough on 2026-09-21.",
           "timeoutMs": 4200000,
           "answers": [
+            {
+              "q": "Fork the course into the GitHub account",
+              "choice": "^Yes, use",
+              "optional": true
+            },
             { "q": "Build your training environment from", "choice": "Yes" }
           ]
         }
@@ -124,7 +129,7 @@
     {
       "id": "3.1",
       "title": "Configure the CI/CD pipeline up to production",
-      "skip": "answers not recorded yet: see scripts/auth.mjs of the training-e2e skill for the rules it uses headless"
+      "skip": "answers not recorded yet: see scripts/auth.mjs of the training scenario of the e2e skill for the rules it uses headless"
     },
     {
       "id": "3.5",
@@ -133,7 +138,7 @@
     },
     {
       "id": "3.10",
-      "title": "Promote a subset with promotion branches (Beta)",
+      "title": "Promote a subset with promotion branches",
       "skip": "the promotion is assembled from the branch window of the DevOps Pipeline and finished in the editor and on GitHub: the command asks two questions, the selection pre-answered by the panel and the conflict answer, and nothing after them is a panel"
     }
   ]

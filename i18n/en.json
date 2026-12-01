@@ -56,7 +56,7 @@
     "description": "How many learners start and finish each level of the free Salesforce DevOps training with sfdx-hardis, and how long the labs really take them.",
     "heading": "Course statistics",
     "intro": [
-      "Read once a week from the public repositories of the {learners} learners who set up the course, and from the badges they claimed.",
+      "Read every Monday and after every badge awarded, from the public repositories of the {learners} learners who set up the course, and from the badges they claimed.",
       "Last update: {date}."
     ],
     "level": "Level {level} - {name}",
@@ -71,7 +71,7 @@
     "fastest": ", fastest {time}",
     "observedTogether": "({labs} observed together: median {median}, {learners}{fastest})",
     "observedLevel": "Observed on {labs}: median {median}, {learners}{fastest}.",
-    "empty": "No numbers yet. They are read once a week, and the first reading has not happened.",
+    "empty": "No numbers yet. They are read every Monday and after every badge awarded, and the first reading has not happened.",
     "funnel": {
       "heading": "Started and completed",
       "intro": [
@@ -118,8 +118,47 @@
         "",
         "The fastest is the fastest time somebody could have done the lab in. A figure under five minutes, or under a quarter of the median, is two labs checked in a row and is set aside. The slowest is not shown: it is somebody who was interrupted.",
         "",
-        "The time a lab page announces is this median, rounded down to five minutes, and the time of a level is rounded down to a quarter of an hour. A lab measured with others takes its share of their time, and a lab fewer than {minSample} learners went through keeps its estimate. The pages are rewritten from the figures every week."
+        "The time a lab page announces is this median, rounded down to five minutes, and the time of a level is rounded down to a quarter of an hour. A lab measured with others takes its share of their time, and a lab fewer than {minSample} learners went through keeps its estimate. The pages are rewritten from the figures every Monday and after every badge awarded."
       ]
+    }
+  },
+  "hallOfFame": {
+    "title": "Guinea Run Hall of Fame",
+    "description": "The best players of Guinea Run, the game hidden in the free Salesforce DevOps training with sfdx-hardis: overall and world by world.",
+    "heading": "Hall of Fame",
+    "intro": [
+      "Guinea Run is a game hidden in this site. Find the guinea pig at the end of the footer of any page, and play.",
+      "",
+      "Each world keeps the best score of each player. Pick a nickname and a guinea pig once in the game, after your first world: from then on your best scores come here on their own."
+    ],
+    "privacy": "Shown to everyone: the nickname, the guinea pig and the scores of each player. Nothing else is stored: no account, no email. A player can remove themselves from the Hall of Fame of the game.",
+    "loading": "Reading the Hall of Fame...",
+    "offline": "The Hall of Fame cannot be read just now. Try again in a moment.",
+    "empty": "Nobody here yet. Play, pick a nickname, and be the first.",
+    "general": {
+      "heading": "All worlds",
+      "intro": "The best score of each world, added up. The top {count} players."
+    },
+    "worlds": {
+      "heading": "World by world",
+      "intro": "The top {count} players of each world. A tie goes to the most stars, then to the fastest boss."
+    },
+    "world": "World {n} - {name}",
+    "worldEmpty": "Nobody finished this world yet.",
+    "generalColumns": ["#", "Player", "Total", "Stars"],
+    "worldColumns": ["#", "Player", "Score", "Mode", "Stars", "Boss time"],
+    "seconds": "{value} s",
+    "pinball": {
+      "heading": "Pipeline Pinball",
+      "intro": "The bonus table, open to whoever finished the ten worlds. The best game of each player, on its own: it is not added to the total. The top {count} players.",
+      "empty": "Nobody has a game of the bonus table here yet.",
+      "columns": ["#", "Player", "Score", "Level", "Missions", "Minutes"]
+    },
+    "orgman": {
+      "heading": "Org-Man",
+      "intro": "The maze, open to whoever finished the ten worlds. The best game of each player, on its own: it is not added to the total. The top {count} players.",
+      "empty": "Nobody has a game of Org-Man here yet.",
+      "columns": ["#", "Player", "Score", "Maze", "Admins caught", "Minutes"]
     }
   },
   "badges": {
@@ -212,9 +251,7 @@
         "consulting company that builds sfdx-hardis and runs its own projects with it: Agentforce and Data Cloud,",
         "Revenue Cloud, Field Service, Managed Services and Salesforce DevOps."
       ],
-      "link": "[See what Cloudity does](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=badge)",
-      "bannerAlt": "Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps",
-      "bannerUrl": "https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=badge"
+      "link": "[See what Cloudity does](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=badge)"
     },
     "takeTheCourse": "Take the course",
     "description": "{name} earned the {badge} badge of the free Salesforce DevOps training with sfdx-hardis, checked by a job that read their public repository.",
@@ -265,5 +302,28 @@
       ],
       "record": "The whole record, as JSON"
     }
+  },
+  "cloudityServices": {
+    "$comment": "The Cloudity services box at the foot of the home page, the Help page, the capstones and the badge pages (scripts/lib/cloudity-box.mjs). The same words as the services block of the sfdx-hardis documentation.",
+    "title": "License free does not mean on your own",
+    "lead": "A delivery pipeline is something you must be able to rely on. Cloudity builds and maintains sfdx-hardis and this course, and offers professional services around them.",
+    "contact": "Talk to a Cloudity expert",
+    "contactUrl": "https://cloudity.com/contact-us/",
+    "services": "Our services",
+    "servicesUrl": "https://sfdx-hardis.cloudity.com/salesforce-professional-services/",
+    "steps": [
+      {
+        "title": "Setup",
+        "text": "Branch strategy, orgs, CI authentication, monitoring and documentation, ready for your first release."
+      },
+      {
+        "title": "Assistance",
+        "text": "Training for admins and developers, release management alongside your team, help on complex deployments."
+      },
+      {
+        "title": "Support",
+        "text": "A subscription for help when a deployment blocks a release, from the people who write the code."
+      }
+    ]
   }
 }

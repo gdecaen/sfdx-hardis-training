@@ -41,13 +41,13 @@ so a renamed documentation page fails CI here rather than surprising a learner.
 | Lab 3.1 - Configurer la pipeline CI/CD jusqu'à la production | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-1-configure-the-pipeline-up-to-production/ |
 | Lab 3.2 - Relire et merger la Pull Request d'un contributeur | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-2-review-a-contributor-pull-request/ |
 | Lab 3.3 - Lire le log de déploiement, et ce que .forceignore lui cache | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-3-deploy-to-integration-and-read-the-log/ |
-| Lab 3.4 - Trois Pull Requests se percutent : choisir l'ordre de merge | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-4-merge-colliding-pull-requests/ |
+| Lab 3.4 - Trois Pull Requests pour une release : revoir l'ordre de merge | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-4-merge-colliding-pull-requests/ |
 | Lab 3.5 - Promouvoir en UAT et écrire les notes de version | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-5-promote-to-uat-and-write-release-notes/ |
 | Lab 3.6 - Livrer en production et lire vos métriques DORA | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-6-release-to-production-and-read-dora-metrics/ |
 | Lab 3.7 - La production est cassée : hotfix et retrofit | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-7-hotfix-and-retrofit/ |
 | Lab 3.8 - Monitorer votre org de production | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-8-monitor-your-production-org/ |
 | Lab 3.9 - Générer la documentation du projet Salesforce | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-9-generate-the-project-documentation/ |
-| Lab 3.10 - Promouvoir un sous-ensemble avec les promotion branches (Beta) | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-10-promote-a-subset-with-promotion-branches/ |
+| Lab 3.10 - Promouvoir un sous-ensemble avec les promotion branches | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-10-promote-a-subset-with-promotion-branches/ |
 | Lab 3.11 - Épreuve finale : mener un cycle de release hebdomadaire | https://sfdx-hardis-training.cloudity.com/fr/level-3-release-manager/3-11-capstone-run-a-weekly-release-cycle/ |
 
 ## sfdx-hardis documentation pages used by the labs
@@ -63,12 +63,14 @@ so a renamed documentation page fails CI here rather than surprising a learner.
 | salesforce-devops-config-cleaning | https://sfdx-hardis.cloudity.com/salesforce-devops-config-cleaning/ |
 | salesforce-devops-config-delta-deployment | https://sfdx-hardis.cloudity.com/salesforce-devops-config-delta-deployment/ |
 | salesforce-devops-config-overwrite | https://sfdx-hardis.cloudity.com/salesforce-devops-config-overwrite/ |
+| salesforce-devops-config-replacement-rules | https://sfdx-hardis.cloudity.com/salesforce-devops-config-replacement-rules/ |
 | salesforce-devops-create-new-user-story | https://sfdx-hardis.cloudity.com/salesforce-devops-create-new-user-story/ |
 | salesforce-devops-deploy-major-branches | https://sfdx-hardis.cloudity.com/salesforce-devops-deploy-major-branches/ |
 | salesforce-devops-git-tokens | https://sfdx-hardis.cloudity.com/salesforce-devops-git-tokens/ |
 | salesforce-devops-handle-merge-request-results | https://sfdx-hardis.cloudity.com/salesforce-devops-handle-merge-request-results/ |
 | salesforce-devops-hotfixes | https://sfdx-hardis.cloudity.com/salesforce-devops-hotfixes/ |
 | salesforce-devops-manual-repo-clean | https://sfdx-hardis.cloudity.com/salesforce-devops-manual-repo-clean/ |
+| salesforce-devops-org-initialization | https://sfdx-hardis.cloudity.com/salesforce-devops-org-initialization/ |
 | salesforce-devops-promotion-branches | https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/ |
 | salesforce-devops-publish-user-story | https://sfdx-hardis.cloudity.com/salesforce-devops-publish-user-story/ |
 | salesforce-devops-pull-request-github | https://sfdx-hardis.cloudity.com/salesforce-devops-pull-request-github/ |
@@ -82,6 +84,7 @@ so a renamed documentation page fails CI here rather than surprising a learner.
 | salesforce-devops-setup-home | https://sfdx-hardis.cloudity.com/salesforce-devops-setup-home/ |
 | salesforce-devops-setup-integration-email | https://sfdx-hardis.cloudity.com/salesforce-devops-setup-integration-email/ |
 | salesforce-devops-setup-integration-generic-ticketing | https://sfdx-hardis.cloudity.com/salesforce-devops-setup-integration-generic-ticketing/ |
+| salesforce-devops-setup-scratch-org-pool | https://sfdx-hardis.cloudity.com/salesforce-devops-setup-scratch-org-pool/ |
 | salesforce-devops-smart-deployment | https://sfdx-hardis.cloudity.com/salesforce-devops-smart-deployment/ |
 | salesforce-devops-solve-deployment-errors | https://sfdx-hardis.cloudity.com/salesforce-devops-solve-deployment-errors/ |
 | salesforce-devops-solve-megalinter-errors | https://sfdx-hardis.cloudity.com/salesforce-devops-solve-megalinter-errors/ |
@@ -91,6 +94,10 @@ so a renamed documentation page fails CI here rather than surprising a learner.
 | salesforce-devops-work-on-user-story | https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story/ |
 | salesforce-devops-work-on-user-story-configuration | https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-configuration/ |
 | salesforce-devops-work-on-user-story-deployment-actions | https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-deployment-actions/ |
+| salesforce-devops-work-on-user-story-deployment-actions-apex | https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-deployment-actions-apex/ |
+| salesforce-devops-work-on-user-story-deployment-actions-data | https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-deployment-actions-data/ |
+| salesforce-devops-work-on-user-story-deployment-actions-manual | https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-deployment-actions-manual/ |
+| salesforce-devops-work-on-user-story-deployment-actions-schedule-batch | https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-deployment-actions-schedule-batch/ |
 | salesforce-devops-work-on-user-story-development | https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-development/ |
 | salesforce-devops-work-on-user-story-profiles | https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-profiles/ |
 | salesforce-monitoring-config-github | https://sfdx-hardis.cloudity.com/salesforce-monitoring-config-github/ |

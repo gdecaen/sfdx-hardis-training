@@ -201,6 +201,85 @@
   }
 }
 
+/* The Hall of Fame boards.
+ *
+ * Their cells are short (a rank, a handle, a number), so the phone rule above,
+ * which gives every cell room for a phrase, sent them into a sideways scroll
+ * that hid the player names. Here a board takes the width of the screen and
+ * each cell only what it needs; the player cell keeps its guinea pig and
+ * nickname on one line. The tables are drawn in the browser by
+ * site-theme/javascripts/hall-of-fame-page.js. */
+.gr-hof .md-typeset__table,
+.gr-hof table:not([class]) {
+  width: 100%;
+}
+
+.gr-hof table:not([class]) td {
+  vertical-align: middle;
+}
+
+.gr-hof table:not([class]) td:nth-child(2) {
+  white-space: nowrap;
+}
+
+/* The guinea pig a player picked: the picture of the game, tinted per coat */
+.gr-hof .gr-hof-coat {
+  display: inline-block;
+  width: 28px;
+  height: 22px;
+  margin-right: 6px;
+  vertical-align: middle;
+  background: center / contain no-repeat;
+}
+
+@media screen and (max-width: 76.1875em) {
+  .gr-hof .md-typeset__table > table {
+    min-width: 0;
+  }
+
+  .gr-hof .md-typeset__table th,
+  .gr-hof .md-typeset__table td,
+  .gr-hof table:not([class]) th,
+  .gr-hof table:not([class]) td {
+    min-width: 0;
+  }
+}
+
+@media screen and (max-width: 44.9375em) {
+  .gr-hof table:not([class]) {
+    font-size: 0.7rem;
+  }
+
+  .gr-hof table:not([class]) th,
+  .gr-hof table:not([class]) td {
+    padding: 0.5em 0.35em;
+  }
+
+  /* A narrow screen fits six columns only if the player cell may wrap,
+   * between the avatar, the handle and the badge, never inside the handle */
+  .gr-hof table:not([class]) td:nth-child(2) {
+    white-space: normal;
+  }
+
+  .gr-hof table:not([class]) td img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .gr-hof table:not([class]) th {
+    line-height: 1.3;
+  }
+
+  /* A world board sits in a note, whose padding the table needs on a phone */
+  .gr-hof details {
+    padding: 0 0.3rem;
+  }
+
+  .gr-hof details > summary {
+    margin: 0 -0.3rem;
+  }
+}
+
 /* light mode table header bgcolor */
 .md-typeset__table th {
   background-color: #F0E8FF;
@@ -521,10 +600,481 @@ html .md-footer-meta.md-typeset .md-footer-cloudity a:not(:focus, :hover) {
   text-underline-offset: 2px;
 }
 
+/* The guinea pig at the end of the footer line: the way into the game hidden in
+   the course (site-theme/javascripts/easter-egg.js). Small on purpose, and it
+   hops on each tap so a reader knows the tap counted. */
+.md-footer-cloudity .guinea-egg {
+  display: inline-block;
+  width: 32px;
+  height: 17px;
+  margin-left: 0.4rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  vertical-align: -3px;
+  cursor: pointer;
+  opacity: 0.8;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.md-footer-cloudity .guinea-egg img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* A brown guinea pig on a dark footer: a soft light rim so it shows */
+  filter: drop-shadow(0 0 1.5px rgba(255, 255, 255, 0.7));
+}
+
+.md-footer-cloudity .guinea-egg:hover,
+.md-footer-cloudity .guinea-egg:focus-visible {
+  opacity: 1;
+}
+
+.md-footer-cloudity .guinea-egg:focus-visible {
+  outline: 2px solid var(--md-footer-fg-color);
+  outline-offset: 2px;
+}
+
+.md-footer-cloudity .guinea-egg--tap {
+  animation: guinea-egg-hop 0.3s ease-out;
+}
+
+@keyframes guinea-egg-hop {
+  50% {
+    transform: translateY(-5px) rotate(-8deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-footer-cloudity .guinea-egg--tap {
+    animation: none;
+  }
+}
+
 /* A primary button in the dark scheme. The link colour set for that scheme above
    also reached the button, whose background is that same purple: the label was
    there and nobody could read it. */
 [data-md-color-scheme="slate"] .md-typeset a.md-button--primary,
 [data-md-color-scheme="slate"] .md-typeset a.md-button--primary:hover {
   color: #0A0620;
+}
+
+/* ---------------------------------------------------------------- step template
+   Every numbered step reads the same way: a header (goal, refresher), Do, Careful
+   when needed, Why, Under the hood, You should now see. The markdown keeps plain
+   headings; scripts/lib/lab-template.mjs turns them into these blocks. A block is
+   told apart by its label and its border before its colour. */
+:root {
+  --lab-do: #4A0BB0;
+  --lab-do-bg: rgb(102 15 242 / 6%);
+  --lab-why: #4B5459;
+  --lab-why-bg: rgb(100 110 115 / 8%);
+  --lab-check: #17703F;
+  --lab-check-bg: rgb(23 112 63 / 8%);
+  --lab-careful: #8A5300;
+  --lab-careful-bg: #FFF4DE;
+  --lab-chip-bg: rgb(102 15 242 / 9%);
+  --lab-chip-fg: #4A0BB0;
+}
+
+[data-md-color-scheme="slate"] {
+  --lab-do: #C4A4FF;
+  --lab-do-bg: rgb(168 123 255 / 9%);
+  --lab-why: #C2B8D9;
+  --lab-why-bg: rgb(255 255 255 / 5%);
+  --lab-check: #6FD69A;
+  --lab-check-bg: rgb(111 214 154 / 9%);
+  --lab-careful: #F0B95C;
+  --lab-careful-bg: rgb(240 185 92 / 12%);
+  --lab-chip-bg: rgb(168 123 255 / 16%);
+  --lab-chip-fg: #DCCBFF;
+}
+
+/* The three lines at the top of a lab */
+.md-typeset .lab-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.6rem 0.9rem;
+  border-left: 3px solid var(--md-primary-fg-color);
+  background: var(--lab-do-bg);
+  border-radius: 0 0.3rem 0.3rem 0;
+}
+
+.md-typeset .lab-meta p {
+  margin: 0;
+}
+
+/* The header under a step heading */
+/* Two columns: the keys as wide as the longest one of the step, the text wrapping in its own column */
+.md-typeset .step-head {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 0.8rem;
+  margin: -0.4rem 0 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .step-head-line {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: baseline;
+  margin: 0.15rem 0;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .step-head-key {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .step-head-refresher a {
+  display: inline-block;
+  margin: 0.1rem 0.15rem;
+  padding: 0 0.55rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  text-decoration: none;
+}
+
+/* The blocks */
+.md-typeset .blk {
+  margin: 1rem 0;
+  padding: 0.2rem 1rem 0.4rem;
+  border-radius: 0.3rem;
+}
+
+.md-typeset .blk > .blk-label {
+  margin: 0.5rem 0 0.3rem;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.md-typeset .blk-do {
+  border: 2px solid var(--lab-do);
+  background: var(--md-default-bg-color);
+}
+
+.md-typeset .blk-do > .blk-label {
+  color: var(--lab-do);
+}
+
+/* Do is the only block with numbers: they become round counters */
+.md-typeset .blk-do > ol {
+  list-style: none;
+  counter-reset: lab-task;
+  margin-left: 0;
+}
+
+.md-typeset .blk-do > ol > li {
+  counter-increment: lab-task;
+  position: relative;
+  margin-left: 2.2em;
+}
+
+.md-typeset .blk-do > ol > li::before {
+  content: counter(lab-task);
+  position: absolute;
+  left: -2.2em;
+  top: 0.05em;
+  width: 1.55em;
+  height: 1.55em;
+  border-radius: 50%;
+  background: var(--lab-do);
+  color: var(--md-default-bg-color);
+  font-size: 0.8em;
+  font-weight: 700;
+  line-height: 1.55em;
+  text-align: center;
+}
+
+.md-typeset .blk-why {
+  border-left: 3px solid var(--md-default-fg-color--lighter);
+  background: var(--lab-why-bg);
+  color: var(--lab-why);
+  font-size: 0.74rem;
+}
+
+.md-typeset .blk-why > .blk-label {
+  color: var(--lab-why);
+}
+
+.md-typeset .blk-check {
+  border: 1px solid var(--lab-check);
+  background: var(--lab-check-bg);
+}
+
+.md-typeset .blk-check > .blk-label {
+  color: var(--lab-check);
+}
+
+/* Careful: the warning box, amber, kept for what fails or is hard to undo */
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-color: var(--lab-careful);
+  background-color: var(--lab-careful-bg);
+}
+
+.md-typeset .warning > .admonition-title,
+.md-typeset .warning > summary {
+  background-color: rgb(240 160 40 / 16%);
+}
+
+.md-typeset .warning > .admonition-title::before,
+.md-typeset .warning > summary::before {
+  background-color: var(--lab-careful);
+}
+
+/* Bold is what the learner sees on a screen. A short run is a button or a menu
+   entry, painted as a chip; a long one (a question a command asks) stays plain bold.
+   Only on lab pages: the home page and the badge pages keep ordinary bold. */
+article:has(.lab-meta) strong:not(.ui-text) {
+  padding: 0.05em 0.4em;
+  border-radius: 0.25em;
+  background: var(--lab-chip-bg);
+  color: var(--lab-chip-fg);
+  font-weight: 600;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+article:has(.lab-meta) .lab-meta strong,
+article:has(.lab-meta) .admonition-title strong,
+article:has(.lab-meta) summary strong,
+article:has(.lab-meta) th strong {
+  padding: 0;
+  background: none;
+  color: inherit;
+  font-weight: 700;
+}
+
+/* Figure captions, added by lab-page.js from the alt text of each screenshot */
+.md-typeset .lab-figure {
+  margin: 0.8rem 0 1.2rem;
+}
+
+.md-typeset .lab-figure > figcaption {
+  margin-top: 0.3rem;
+  max-width: none;
+  font-size: 0.68rem;
+  font-style: normal;
+  color: var(--md-default-fg-color--light);
+  text-align: left;
+}
+
+.md-typeset .lab-figure > figcaption b {
+  color: var(--md-default-fg-color);
+}
+
+/* A screenshot shows the panel at about 40% of its size, so it says it can be
+   enlarged: "click to enlarge" in its caption, always, and a magnifier in its
+   corner on hover only, so it never hides part of the picture while reading. */
+.md-typeset .lab-figure > a.glightbox {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: top;
+}
+
+.md-typeset .lab-figure > a.glightbox::after {
+  content: "";
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  background-color: #6610F2;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6'/%3E%3Cpath d='M15 15l5 5M10.5 8v5M8 10.5h5'/%3E%3C/svg%3E");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 60%;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 25%);
+  opacity: 0;
+  transition: opacity 0.15s, transform 0.15s;
+  pointer-events: none;
+}
+
+.md-typeset .lab-figure > a.glightbox:hover::after,
+.md-typeset .lab-figure > a.glightbox:focus-visible::after {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.md-typeset .lab-figure .lab-figure-zoom {
+  margin-left: 0.4em;
+  color: var(--md-typeset-a-color);
+  cursor: zoom-in;
+  white-space: nowrap;
+}
+
+/* The titles of code blocks: Type this, Output, Config, Edit this file */
+.md-typeset .highlight > .filename {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* The ticks, saved per browser by lab-page.js */
+.md-typeset .task-list-control input[type="checkbox"]:not([disabled]) + .task-list-indicator {
+  cursor: pointer;
+}
+
+.md-typeset .lab-tick {
+  width: 1.05em;
+  height: 1.05em;
+  accent-color: var(--lab-check);
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.md-typeset .blk-check .lab-step-done {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0.2rem 0 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--lab-check);
+  cursor: pointer;
+}
+
+.md-nav__link.lab-step-is-done::after {
+  content: " ✓";
+  color: var(--lab-check);
+  font-weight: 700;
+}
+
+/* The Cloudity services box (scripts/lib/cloudity-box.mjs), at the foot of the home page, the Help
+   page, the capstones and the badge pages. The same block as the services block of the sfdx-hardis
+   documentation: a navy box, the white logo, two buttons, and the three steps of the offer. */
+.md-typeset .cl-services {
+  align-items: center;
+  background: linear-gradient(120deg, var(--cloudity-navy) 0%, var(--cloudity-navy) 45%, var(--cloudity-plum) 100%);
+  border-radius: 1rem;
+  box-shadow: 0 6px 22px rgb(27 10 63 / 28%);
+  color: #ffffff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin: 1.6rem 0;
+  padding: 1.8rem;
+}
+
+.md-typeset .cl-services > div {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.md-typeset .cl-services img.cl-services-logo {
+  border: 0;
+  box-shadow: none;
+  display: block;
+  height: 1.3rem;
+  width: auto;
+}
+
+.md-typeset .cl-services p {
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.8rem;
+  line-height: 1.6;
+  margin: 0 0 0.8rem;
+}
+
+.md-typeset .cl-services p.cl-services-title {
+  color: #ffffff;
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0.8rem 0 0.6rem;
+}
+
+.md-typeset .cl-services-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.md-typeset .cl-services a.cl-btn {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  display: inline-flex;
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-height: 2rem;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+}
+
+.md-typeset .cl-services a.cl-btn--light {
+  background: #ffffff;
+  color: var(--cloudity-blue);
+}
+
+.md-typeset .cl-services a.cl-btn--light:hover,
+.md-typeset .cl-services a.cl-btn--light:focus-visible {
+  background: #e8efff;
+  color: var(--cloudity-navy);
+}
+
+.md-typeset .cl-services a.cl-btn--ghost {
+  border-color: rgb(255 255 255 / 40%);
+  color: #ffffff;
+}
+
+.md-typeset .cl-services a.cl-btn--ghost:hover,
+.md-typeset .cl-services a.cl-btn--ghost:focus-visible {
+  background: rgb(255 255 255 / 12%);
+  color: #ffffff;
+}
+
+.md-typeset ol.cl-services-steps {
+  display: flex;
+  flex: 1.2 1 18rem;
+  flex-direction: column;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset ol.cl-services-steps > li {
+  background: rgb(255 255 255 / 6%);
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 0.7rem;
+  display: flex;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0.8rem 1rem;
+}
+
+.md-typeset ol.cl-services-steps > li > b {
+  color: #8a46f5;
+  font-size: 1.1rem;
+}
+
+.md-typeset ol.cl-services-steps .cl-step {
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.7rem;
+  line-height: 1.55;
+}
+
+.md-typeset ol.cl-services-steps .cl-step-title {
+  color: #ffffff;
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
 }
