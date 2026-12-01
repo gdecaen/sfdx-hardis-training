@@ -20,7 +20,7 @@ depends_on:
 
 **Level**: 3 Release Manager
 
-**Time**: ~5 min<!-- observed --> (observed: median 9 min, 14 learners, fastest 5 min)<!-- /observed -->
+**Time**: ~5 min<!-- observed --> (observed: median 7 min, 16 learners, fastest 5 min)<!-- /observed -->
 
 **You will**: produce readable documentation of an org nobody has documented in two years, from the
 sources you already have.
@@ -302,4 +302,4 @@ Welcome page > **Training: Level 3** > **Check my work**, then pick **Lab 3.9**.
 
 - [Generate documentation](https://sfdx-hardis.cloudity.com/salesforce-project-doc-generate/)
 
-[Next: Lab 3.10 - Promote a subset with promotion branches (Beta)](3-10-promote-a-subset-with-promotion-branches.md){ .md-button .md-button--primary }
+[Next: Lab 3.10 - Promote a subset with promotion branches](3-10-promote-a-subset-with-promotion-branches.md){ .md-button .md-button--primary }

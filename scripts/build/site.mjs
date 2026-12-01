@@ -26,6 +26,7 @@ import { PILL_PALETTE } from "./annotate.mjs";
 import { strings, universeText, fill } from "../lib/strings.mjs";
 import { backlogPage, storyPage, badgesPage, badgePage, statsPage, hallOfFamePage } from "../lib/pages.mjs";
 import { applyLabTemplate, markLongBold, templateWords } from "../lib/lab-template.mjs";
+import { expandCloudityServices } from "../lib/cloudity-box.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, "..", "..");
@@ -52,6 +53,8 @@ const courseStats = (() => {
 // The language the site leads with: its home page is the home page of the site,
 // and its backlog, stories and badges keep the URLs the outside world holds.
 const SITE_LANG = "en";
+// The white Cloudity logo of the services box, from the root of the site: pages sit at every depth
+const CLOUDITY_LOGO = "/theme/images/cloudity-text-logo-white.svg";
 
 /**
  * The URL of a page inside the site, from the file that builds it.
@@ -231,12 +234,20 @@ function prepareLab(locale) {
   }
   // Fails now, not halfway through the pages, when the locale has no template words
   templateWords(locale);
-  // The step template first, on the markdown as written; the pills next, then the long
-  // bold runs, which must not reach into a pill already painted
+  // The Cloudity services box first, so nothing below reads its HTML as lab text; then the step
+  // template, on the markdown as written; the pills next, then the long bold runs, which must not
+  // reach into a pill already painted
+  const s = strings(locale);
   return (content, source, target) =>
     markLongBold(
       colorPillReferences(
-        foldTroubleshooting(applyLabTemplate(rewriteEscapingLinks(content, source, target), locale), heading)
+        foldTroubleshooting(
+          applyLabTemplate(
+            rewriteEscapingLinks(expandCloudityServices(content, { s, logo: CLOUDITY_LOGO }), source, target),
+            locale
+          ),
+          heading
+        )
       )
     );
 }
@@ -596,8 +607,6 @@ function badgePages() {
     // The example Trailhead banner lives with the lab assets, one tree up from
     // the badges folder of the site language and two up from any other.
     const exampleBanner = `${locale === SITE_LANG ? ".." : "../.."}/_assets/badges/trailhead-banner.png`;
-    // The Cloudity services banner of this language, in the same tree
-    const brand = `${locale === SITE_LANG ? ".." : "../.."}/_assets/brand/cloudity-services-${locale}`;
 
     const indexAlternates = {};
     for (const other of locales) {
@@ -635,7 +644,7 @@ function badgePages() {
         // The banner version: one file per level, next to the badge images
         bannerImage: (level) => `${images}/banner-level-${level}.svg`,
         postImage: post ? `${images.replace(/img$/, "post")}/${holder.key}.png` : null,
-        cloudityBanner: { wide: `${brand}.png`, narrow: `${brand}-narrow.png` },
+        cloudityLogo: CLOUDITY_LOGO,
         // The course in the language of the page, which is the one a reader of
         // the post most likely reads too
         courseUrl: `${universe.course.site}/${localePrefix(locale)}`,

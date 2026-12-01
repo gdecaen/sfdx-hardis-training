@@ -5,7 +5,7 @@ description: "Étendez une pipeline Salesforce à deux étages jusqu'à la produ
 level: 3
 lab: 1
 lang: fr
-source_rev: "c881642c5ceca27f6db81b58573a95e3bf931ea7"
+source_rev: "f48785db5f4e96ac69a285e615a9d948ffc57eff"
 screenshots:
   - annotated/vscode/devops-pipeline-fresh--one-column
   - annotated/vscode/devops-pipeline-level3-split
@@ -41,7 +41,7 @@ depends_on:
 
 **Niveau** : 3 Release Manager
 
-**Durée** : ~1 h 35<!-- observed --> (observé : médiane 1 h 39, 14 participants, le plus rapide 26 min)<!-- /observed -->
+**Durée** : ~1 h 05<!-- observed --> (observé : médiane 1 h 05, 16 participants, le plus rapide 17 min)<!-- /observed -->
 
 **Vous allez** : transformer une pipeline à deux étages en une pipeline à quatre étages qui atteint la
 production, donner aux deux nouveaux étages leur org et un identifiant avec lequel un vrai projet peut
@@ -608,7 +608,7 @@ chose qui n'est pas encore arrivé.
 La plupart des semaines, un release manager promeut une branche entière : tout ce qui est dans `uat`
 part vers `preprod` ensemble, parce que c'est la version que les testeurs ont testée. Certaines
 semaines, le métier valide une story et pas celle d'à côté, et la date de livraison ne bouge pas.
-sfdx-hardis a une fonctionnalité en Beta pour cette semaine-là, les promotion branches, et le
+sfdx-hardis a une fonctionnalité pour cette semaine-là, les promotion branches, et le
 [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) est l'endroit où vous vous en servez.
 
 #### À faire
@@ -621,8 +621,8 @@ sfdx-hardis a une fonctionnalité en Beta pour cette semaine-là, les promotion 
    understand their impact as they drift from DevOps best practices* : il vaut pour chaque réglage
    qui s'y trouve, celui-ci compris
 3. Cliquez sur **Edit**
-4. Activez **Enable promotion branches (Beta)** **(1)**
-5. Ajoutez une ligne à **Allowed promotion steps (Beta)** **(2)** :
+4. Activez **Enable promotion branches** **(1)**
+5. Ajoutez une ligne à **Allowed promotion steps** **(2)** :
    - **Source branch** : `uat`
    - **Target branch** : `preprod`
 6. Cliquez sur **Save**
@@ -657,13 +657,13 @@ sur ce cours arrive aux Labs 3.5 et 3.6.
 Activez la fonctionnalité ici et elle arrive toute seule dans `uat`, `preprod` et `main`, avec le
 reste de la configuration de la pipeline, à temps pour le [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md). Activez-la au [Lab 3.10](3-10-promote-a-subset-with-promotion-branches.md) et vous vous
 devez trois merges avant de pouvoir vous en servir, ce qui est exactement le genre de détail qui fait
-passer une fonctionnalité Beta pour cassée alors qu'elle est seulement en retard.
+passer une fonctionnalité pour cassée alors qu'elle est seulement en retard.
 
 </details>
 
 #### Vous devriez voir
 
-- **Enable promotion branches (Beta)** activé, et une ligne dans **Allowed promotion steps (Beta)** :
+- **Enable promotion branches** activé, et une ligne dans **Allowed promotion steps** :
   `uat` vers `preprod`
 
 ### 11. Publier la configuration par une Pull Request
@@ -852,7 +852,7 @@ Pool**, dans les commandes **Setup Configuration**. Voir
 
 ![Le panneau Scratch Org Pool, avec quatre scratch orgs prêtes sur cinq](../../_assets/annotated/vscode/scratch-org-pool.png)
 
-Initialisation des orgs (Beta). Elle liste ce que reçoit chaque nouvelle scratch org ou sandbox,
+Initialisation des orgs. Elle liste ce que reçoit chaque nouvelle scratch org ou sandbox,
 dans l'ordre : packages, sources du projet, permission sets, données, scripts Apex. Le pool exécute
 les mêmes étapes quand il se remplit. Menu engrenage du DevOps Pipeline, **Configure Org
 Initialization**. Voir
@@ -860,7 +860,7 @@ Initialization**. Voir
 
 ![Le panneau Org Initialization, avec les étapes que recevrait une nouvelle scratch org Helios](../../_assets/annotated/vscode/org-initialization.png)
 
-Règles de remplacement (Beta). Certaines métadonnées doivent changer d'une org à l'autre : une URL
+Règles de remplacement. Certaines métadonnées doivent changer d'une org à l'autre : une URL
 d'endpoint, un mot de passe lu dans un secret de la CI, une permission que la production ne doit pas
 accorder. Une règle de remplacement modifie les fichiers juste avant chaque déploiement, pour l'org
 visée, et le repository garde une seule version. Helios pourrait s'en servir : chaque org réserve ses
@@ -1000,7 +1000,7 @@ Welcome page > **Training: Level 3** > **Check my work**, puis choisissez le **L
 - [Authentification GitHub Actions](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-auth-github/)
 - [Récupérer une org existante](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-existing-org/)
 - [Mettre en place un pool de scratch orgs](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-scratch-org-pool/)
-- [Initialiser les scratch orgs et les sandboxes (Beta)](https://sfdx-hardis.cloudity.com/salesforce-devops-org-initialization/)
-- [Règles de remplacement (Beta)](https://sfdx-hardis.cloudity.com/salesforce-devops-config-replacement-rules/)
+- [Initialiser les scratch orgs et les sandboxes](https://sfdx-hardis.cloudity.com/salesforce-devops-org-initialization/)
+- [Règles de remplacement](https://sfdx-hardis.cloudity.com/salesforce-devops-config-replacement-rules/)
 
 [Suite : Lab 3.2 - Relire et merger la Pull Request d'un contributeur](3-2-review-a-contributor-pull-request.md){ .md-button .md-button--primary }

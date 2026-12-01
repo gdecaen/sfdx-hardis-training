@@ -271,9 +271,7 @@
         "conseil Salesforce qui développe sfdx-hardis et mène ses propres projets avec : Agentforce et Data Cloud,",
         "Revenue Cloud, Field Service, services managés et Salesforce DevOps."
       ],
-      "link": "[Découvrir ce que fait Cloudity](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=badge)",
-      "bannerAlt": "Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps",
-      "bannerUrl": "https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=badge"
+      "link": "[Découvrir ce que fait Cloudity](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=badge)"
     },
     "takeTheCourse": "Suivre le cours",
     "description": "{name} a obtenu le badge {badge} de la formation Salesforce DevOps gratuite avec sfdx-hardis, vérifié par un job qui a lu son repository public.",
@@ -559,5 +557,28 @@
       }
     }
   },
-  "source_rev": "4e3f39299efe1f5811884d255aa6e182e6e84aff"
+  "source_rev": "9e9be89374415def2787243b1e371d5a7a82eb8c",
+  "cloudityServices": {
+    "$comment": "La boîte des services Cloudity en bas de la page d'accueil, de la page Aide, des capstones et des pages de badge (scripts/lib/cloudity-box.mjs). Les mêmes mots que le bloc des services de la documentation sfdx-hardis.",
+    "title": "Gratuit ne veut pas dire seul",
+    "lead": "Un pipeline de livraison doit être fiable. Cloudity développe et maintient sfdx-hardis et ce cours, et propose des services professionnels autour.",
+    "contact": "Parler à un expert Cloudity",
+    "contactUrl": "https://cloudity.com/fr/contactez-nous/",
+    "services": "Nos services",
+    "servicesUrl": "https://sfdx-hardis.cloudity.com/salesforce-professional-services/",
+    "steps": [
+      {
+        "title": "Mise en place",
+        "text": "Stratégie de branches, orgs, authentification de la CI, monitoring et documentation, prêts pour votre première release."
+      },
+      {
+        "title": "Accompagnement",
+        "text": "Formation des admins et des développeurs, release management aux côtés de votre équipe, aide sur les déploiements complexes."
+      },
+      {
+        "title": "Support",
+        "text": "Un abonnement pour être aidé quand un déploiement bloque une release, par les personnes qui écrivent le code."
+      }
+    ]
+  }
 }

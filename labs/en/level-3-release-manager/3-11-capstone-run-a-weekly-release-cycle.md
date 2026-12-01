@@ -21,7 +21,7 @@ depends_on:
 
 **Level**: 3 Release Manager
 
-**Time**: ~1 h<!-- observed --> (observed: median 1 h, 15 learners, fastest 20 min)<!-- /observed -->
+**Time**: ~1 h<!-- observed --> (observed: median 1 h, 17 learners, fastest 20 min)<!-- /observed -->
 
 **You will**: do a whole week in one sitting, with no step-by-step, and end with something you could
 show somebody.
@@ -234,15 +234,14 @@ sign-off, not the tooling.
 ## When you would rather not do it alone
 
 You now know what a release cycle costs: somebody in the seat, every week. When nobody on your team
-can hold it, [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity), the company behind sfdx-hardis and this course, sets the
+can hold it, [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-professional-services/), the company behind sfdx-hardis and this course, sets the
 pipeline up, trains the team, and provides a release manager as a service. Its
 [Managed Services](https://cloudity.com/services/managed-services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3) go further and run the org for you.
 
 The same company delivers Agentforce, Data Cloud, Revenue Cloud and Field Service projects:
 [see everything Cloudity does](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3).
 
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3)
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3)
+<!-- cloudity-services: capstone-3 -->
 
 ## Thank you
 
@@ -253,4 +252,4 @@ training repository. The labs that are hardest to follow are usually the ones no
 
 - [Release Manager Guide](https://sfdx-hardis.cloudity.com/salesforce-devops-release-home/)
 - [Setup checklist for a real project](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-checklist/)
-- [Promotion branches (Beta)](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)
+- [Promotion branches](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)
